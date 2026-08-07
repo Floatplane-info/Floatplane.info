@@ -73,7 +73,7 @@
         They might not be perfect but they would at least be usable.
     </p>
     <p>
-        Floatplane peeps, if you're reading this, i'd be very willing to walk you though (or more)
+        Floatplane peeps, if you're reading this, i'd be very willing to walk you through (or more)
         how I implemented this search, which can be run fully-self-hosted for free.
     </p>
     <p>

@@ -51,7 +51,11 @@ export const GET: RequestHandler = async ({platform, url}) => {
         } else if(sortBy === "newest") {
             sort_by = "timestamp:desc"
         } else if(sortBy === "relevant") {
-            sort_by =  similarityField + ":desc"
+            sort_by = similarityField + ":desc"
+        } else if(sortBy === "likes") {
+            sort_by = "likes:desc"
+        } else if(sortBy === "dislikes") {
+            sort_by = "dislikes:desc"
         }
     }
 
